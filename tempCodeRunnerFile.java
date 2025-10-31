@@ -1,2 +1,3 @@
-    // System.out.print("BFS Temporary Approach: ");
-        // bfs(nums);
+  else{
+                set.add(n);
+            }
